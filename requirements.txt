@@ -2,7 +2,7 @@
 
 # API and server
 fastapi>=0.115,<1.0
-uvicorn[standard]>=0.30,<1.0
+uvicorn>=0.30,<1.0
 
 # Configuration and validation
 pydantic>=2.8,<3.0
