@@ -1,7 +1,7 @@
 
 import { createClient } from "./supabase/client";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL!;
+const API_URL = process.env.NEXT_PUBLIC_API_URL?.replace(/\/+$/, "") || "";
 
 interface AuthResponse {
   message: string;
